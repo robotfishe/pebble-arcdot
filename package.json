@@ -1,0 +1,247 @@
+{
+  "name": "pebble-arcdot",
+  "version": "0.1.1",
+  "author": "robotfishe",
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "pebble": {
+    "displayName": "ArcDot",
+    "uuid": "aa36f945-e34d-4309-a065-7eb1d6e2f190",
+    "sdkVersion": "3",
+    "manifestVersion": 2,
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "usesPermissions": [
+      {
+        "name": "Calendar",
+        "reason": "Fill the agenda arc from the calendars you pick in the Pebble app",
+        "required": true
+      },
+      {
+        "name": "Location",
+        "reason": "Show weather for your location",
+        "required": true
+      }
+    ],
+    "messageKeys": [
+      "AGENDA",
+      "W_TEMP",
+      "W_COND",
+      "W_TREND",
+      "REQ_SYNC",
+      "INV",
+      "COL_BG",
+      "COL_LIT",
+      "COL_INACTIVE",
+      "COL_BATT",
+      "COL_BATT_LOW",
+      "COL_CAL",
+      "BATT_MODE",
+      "ICON_MODE"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "ARCDOTFOUR_23",
+          "file": "arcdot-four.ttf"
+        },
+        {
+          "type": "font",
+          "name": "ARCDOTFOUR_54",
+          "file": "arcdot-four.ttf"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_SUN",
+          "file": "weather-icons/sunny.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_CLOUD",
+          "file": "weather-icons/cloud.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_PART_CLOUD",
+          "file": "weather-icons/part_cloud.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_RAIN",
+          "file": "weather-icons/rain.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_SNOW",
+          "file": "weather-icons/snow.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_THUNDER",
+          "file": "weather-icons/thunder.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_FOG",
+          "file": "weather-icons/fog.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_WIND",
+          "file": "weather-icons/wind.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_CLEAR_NIGHT",
+          "file": "weather-icons/clear_night.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_PART_CLOUD_NIGHT",
+          "file": "weather-icons/part_cloud_night.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "WEATHER_NO_DATA",
+          "file": "weather-icons/no_data.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_UP",
+          "file": "trend-icons/increase.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_DOWN",
+          "file": "trend-icons/decrease.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_FRIENDLY_RAIN",
+          "file": "trend-icons/friendly-rain.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_FRIENDLY_SNOW",
+          "file": "trend-icons/friendly-snow.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_FRIENDLY_STOP",
+          "file": "trend-icons/friendly-precip-stopping.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_RAIN_LIGHT",
+          "file": "trend-icons/chart-rain-light.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_RAIN_HEAVY",
+          "file": "trend-icons/chart-rain-heavy.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_SNOW_LIGHT",
+          "file": "trend-icons/chart-snow-light.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_SNOW_HEAVY",
+          "file": "trend-icons/chart-snow-heavy.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_SLEET",
+          "file": "trend-icons/chart-rain-and-snow.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_RAIN_STOP",
+          "file": "trend-icons/chart-rain-stopping.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_SNOW_STOP",
+          "file": "trend-icons/chart-snow-stopping.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_CHART_THUNDER",
+          "file": "trend-icons/chart-thunder.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_CHART_THUNDER_STOP",
+          "file": "trend-icons/chart-thunder-stopping.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_CHART_HAIL",
+          "file": "trend-icons/chart-hail.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_CHART_HAIL_STOP",
+          "file": "trend-icons/chart-hail-stopping.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_CHART_FOG",
+          "file": "trend-icons/chart-fog.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_CHART_FOG_CLEAR",
+          "file": "trend-icons/chart-fog-clearing.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_CHART_WIND_UP",
+          "file": "trend-icons/chart-wind-increase.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_CHART_WIND_DOWN",
+          "file": "trend-icons/chart-wind-decrease.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_FRIENDLY_THUNDER",
+          "file": "trend-icons/friendly-thunder.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_FRIENDLY_HAIL",
+          "file": "trend-icons/friendly-hail.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_FRIENDLY_FOG",
+          "file": "trend-icons/friendly-fog.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_FRIENDLY_FOG_CLEAR",
+          "file": "trend-icons/friendly-fog-clearing.pdc"
+        },
+        {
+          "type": "raw",
+          "name": "TREND_STABLE",
+          "file": "trend-icons/stable-flat.pdc"
+        }
+      ]
+    }
+  }
+}
