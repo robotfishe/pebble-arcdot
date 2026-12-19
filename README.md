@@ -98,10 +98,11 @@ Friendly mode is deliberately coarser: rain, snow, storm, or hail, a single icon
 <tr>
 <td><img src="trend-icons/friendly-fog.svg" width="96"><br><b>fog developing</b></td>
 <td><img src="trend-icons/friendly-fog-clearing.svg" width="96"><br><b>fog clearing</b></td>
+<td><img src="trend-icons/both-stable.svg" width="96"><br><b>stable</b> — nothing significant in the next hour</td>
+<td><img src="trend-icons/both-increase.svg" width="96"><br><b>temp rising</b> (Δ > 2 °C)</td>
+<td><img src="trend-icons/both-decrease.svg" width="96"><br><b>temp falling</b> (Δ > 2 °C)</td>
 </tr>
 </table>
-
-Temperature and stable glyphs are shared between modes (see the chart table).
 
 ## Building
 
