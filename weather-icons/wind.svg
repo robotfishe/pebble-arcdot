@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <title>wind.svg</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="64" height="64" fill="#000000"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect class="d" x="22" y="18" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="47" y="43" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="32" y="13" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="22" y="8" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="27" y="8" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="42" y="43" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="27" y="18" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="7" y="18" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="12" y="18" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="17" y="18" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="17" y="33" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="22" y="33" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="52" y="48" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="42" y="53" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="47" y="53" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="7" y="43" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="12" y="43" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="17" y="43" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="22" y="43" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="27" y="43" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="32" y="43" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="37" y="43" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="42" y="33" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="52" y="28" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="42" y="23" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="47" y="23" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="47" y="33" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="27" y="33" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="32" y="33" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="37" y="33" width="4" height="4" fill="#ffffff"/>
+    <rect class="d" x="37" y="23" width="4" height="4" fill="#ffffff"/>
+  </g>
+</svg>
