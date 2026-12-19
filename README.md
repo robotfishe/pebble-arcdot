@@ -4,11 +4,11 @@ A dot-matrix watchface for the Pebble Round 2 (gabbro, 260×260): your next 12 h
 
 <table>
 <tr>
-<td><img src="publish/gabbro_1.png" width="180"></td>
-<td><img src="publish/gabbro_2.png" width="180"></td>
-<td><img src="publish/gabbro_3.png" width="180"></td>
-<td><img src="publish/gabbro_4.png" width="180"></td>
-<td><img src="publish/gabbro_5.png" width="180"></td>
+<td><img src="screenshots/gabbro_1.png" width="180"></td>
+<td><img src="screenshots/gabbro_2.png" width="180"></td>
+<td><img src="screenshots/gabbro_3.png" width="180"></td>
+<td><img src="screenshots/gabbro_4.png" width="180"></td>
+<td><img src="screenshots/gabbro_5.png" width="180"></td>
 </tr>
 </table>
 
