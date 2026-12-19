@@ -55,7 +55,7 @@ Chart mode gives you a little more detail, using symbols based on maritime weath
 <td><img src="trend-icons/chart-rain-stopping.svg" width="96"><br><b>rain stopping</b></td>
 </tr>
 <tr>
-<th colspan="3">Snow</th>
+<th colspan="4">Snow</th>
 </tr>
 <tr>
 <td><img src="trend-icons/chart-snow-light.svg" width="96"><br><b>light snow starting</b></td>
@@ -64,7 +64,7 @@ Chart mode gives you a little more detail, using symbols based on maritime weath
 <td><img src="trend-icons/chart-snow-stopping.svg" width="96"><br><b>snow stopping</b></td>
 </tr>
 <tr>
-<th colspan="3">Thunder & hail</th>
+<th colspan="4">Thunder & hail</th>
 </tr>
 <tr>
 <td><img src="trend-icons/chart-thunder.svg" width="96"><br><b>thunderstorm starting</b></td>
@@ -73,7 +73,7 @@ Chart mode gives you a little more detail, using symbols based on maritime weath
 <td><img src="trend-icons/chart-hail-stopping.svg" width="96"><br><b>hail stopping</b></td>
 </tr>
 <tr>
-<th colspan="3">Wind & fog (chart mode only for wind)</th>
+<th colspan="4">Wind & fog (chart mode only for wind)</th>
 </tr>
 <tr>
 <td><img src="trend-icons/chart-wind-increase.svg" width="96"><br><b>wind rising</b></td>
