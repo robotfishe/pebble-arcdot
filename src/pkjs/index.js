@@ -234,6 +234,20 @@ var hourTimer = null;
 // as the future (Julian's boundary rule, 2026-12-18).
 var LEAD_SEC = 16 * 60;
 
+// Icon style read from Clay's persisted settings: Clay 1.x stores all
+// fields as ONE JSON object under the localStorage key 'clay-settings'.
+// Friendly mode (0 / unset / parse trouble) wind-blinds the ladder below:
+// wind verdicts have no friendly glyph, and a major wind rise must not
+// swallow the temp arrow that friendly mode does have a glyph for.
+function chartModeActive() {
+  try {
+    var blob = JSON.parse(localStorage.getItem('clay-settings')) || {};
+    var mode = blob.ICON_MODE;
+    if (mode === undefined) return false;
+    return (typeof mode === 'string') ? parseInt(mode, 10) > 0 : mode > 0;
+  } catch (err) { return false; }
+}
+
 // Hazard-ladder verdict for the LEAD window, computed from the cached
 // properties bag: raw WMO series drive storm/hail/fog (the nine-code
 // condition series drives precipitation starts/stops), wind and temperature
@@ -300,7 +314,10 @@ function computeTrend() {
       beaufortDown = Math.max(0, bfNow - bfNext);
     }
   }
-  if (beaufortUp >= 2) return TREND_WIND_UP;
+  // Friendly mode skips the wind-rise verdict: the event falls through to
+  // the temp/stable tier (a wind scene with no other signal shows STABLE,
+  // not a blank slot). Chart mode keeps the arrow.
+  if (chartModeActive() && beaufortUp >= 2) return TREND_WIND_UP;
   var tempDeltaC = 0;
   if (tempSeries) {
     var tempPair = pair(tempSeries);
@@ -311,6 +328,10 @@ function computeTrend() {
     }
   }
   if (Math.abs(tempDeltaC) > TEMP_TREND_C) return tempDeltaC > 0 ? TREND_UP : TREND_DOWN;
+  // P7 - wind easing: same significance floor as P5 (>=2 Beaufort steps;
+  // a 1-step fall is insignificant and falls through to stable, mirroring
+  // the 1-step rise). Friendly mode stays wind-blind here too.
+  if (chartModeActive() && beaufortDown >= 2) return TREND_WIND_DOWN;
   // 1-step rise is insignificant -> falls through to stable (20 reserved).
   // P8 - stable: the catch-all when both temp points are known (a small,
   // insignificant drift IS stable); no usable temp data means no data, no
