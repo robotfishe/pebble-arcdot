@@ -132,8 +132,10 @@ The weather and trend icons are authored on a dot grid and converted to PDC (Peb
 - `svg2pdc_zenith.py` — SVG → PDC v1 converter (Python 3, precise paths)
 - `pdc_render.py` — independent PDC decoder/rasteriser used to census-verify every conversion round-trip
 
-## License & provenance
+## License
 
 ArcDot is licensed under [CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/). See [LICENSE.md](LICENSE.md) for the full notice and third-party attributions (@rebble/clay is MIT).
 
-All design work — icons and the custom Arcdot fonts — was done by human hands. Code was written collaboratively by the author with an AI agent running on a local home server, and reviewed line-by-line by the human author before release.
+## AI use disclosure
+
+All design work, including icons and custom fonts, was done by human hands. An AI agent and the human designer worked collaboratively on the code, which was carefully reviewed line-by-line by the human coder before being published. The AI used in this project was a local model running on a home server, not a water-guzzling cloud service.
