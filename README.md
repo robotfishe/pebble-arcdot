@@ -14,15 +14,15 @@ A dot-matrix watchface for the Pebble Round 2 (gabbro, 260×260): your next 12 h
 
 ## What's on the dial
 
-- **Agenda arc (top edge)** — 48 slots × 15 minutes covering the next 12 hours. Calendar events appear as dots at the right and march left as they approach the present. Uses the calendars you pick in the Pebble mobile app.
+- **Agenda arc (top edge)** — 48 slots × 15 minutes covering the next 12 hours. Calendar events appear as dots at the right and march left as they approach the present. Uses the calendars you pick in the Pebble mobile app. (A future update is planned to bring per-calendar colour syncing so you'll know instantly if that entry half an hour from now is on your "work stuff" calendar or your "partner's birthday don't forget again" calendar.)
 - **Alarm tick (inner ring)** — one marker at the slot your *next watch alarm* lands in, if it's within the next 12 hours. (Note: Pebble alarms live on the watch, but alarms set on your phone do not sync. Trying to make phone alarms show up is a goal for future versions.)
 - **Battery arc (bottom edge)** — 10 dots, each representing 10% of your battery. Choose one of two styles: left-aligned with visible empty dots, or centred lit-only. Switches to your chosen low-battery colour at ≤10%.
-- **Weather row** — temperature (degrees only — you know your own unit setting), an icon for current conditions, and **one trend icon**: the single most important forecasted change over the next hour.
+- **Weather row** — temperature , an icon for current conditions, and **one trend icon**: the single most important forecasted change over the next hour. After all, you don't need your watch to tell you everything the weather's going to do for the rest of the week; you need it to tell you whether to grab a hat before you walk to the corner shop. The standard Pebble weather plugin works, but Weather Enhanced by Null Syntax is recommended for better hourly condition data.
 - All colours, the battery style, and the trend icon style are configurable from the face's settings page in the Pebble phone app.
 
 ## How the trend icon works
 
-One number arrives from the phone side, and the dial maps it through the icon set you chose (friendly or chart). The verdict follows a priority ladder — arrivals outrank easings, because the useful signal is what's *coming*:
+One number arrives from the phone side, and the dial maps it through the icon set you chose (friendly or chart). The verdict follows a priority ladder:
 
 1. storm / hail start
 2. rain or snow start
