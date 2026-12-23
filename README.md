@@ -1,6 +1,6 @@
 # ArcDot
 
-A dot-matrix watchface for the Pebble Round 2 (gabbro, 260×260): your next 12 hours, your battery, and weather information that matters — all sitting next to the time, glanceable at a wrist-flick.
+A dot-matrix watchface for the Pebble Round 2: your next 12 hours, your battery, and weather information that matters.
 
 <table>
 <tr>
